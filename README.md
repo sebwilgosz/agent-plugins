@@ -4,11 +4,36 @@ Agent plugins for Claude Code by [Sebastian Wilgosz](https://sebwilgosz.com).
 
 ```
 /plugin marketplace add sebwilgosz/agent-plugins
-/plugin install <plugin>@engineer-of-wealth
+/plugin install <plugin>@sebwilgosz
 ```
 
 | Plugin | What it does | Price | Get it |
 |---|---|---|---|
 | `executor` | Spec in, a stack of reviewed PRs out. It builds each PR, reviews it, verifies every finding and fixes the confirmed bugs. Works best with gh stack. | Free (MIT) | [sebwilgosz.com/products/executor](https://sebwilgosz.com/products/executor) |
 
-Updates: `/plugin marketplace update engineer-of-wealth`.
+Updates: `/plugin marketplace update sebwilgosz`.
+
+## Moving from @engineer-of-wealth
+
+This marketplace was renamed from `engineer-of-wealth` to `sebwilgosz`. Installs now read `<plugin>@sebwilgosz`.
+
+To move over:
+
+```
+/plugin marketplace remove engineer-of-wealth
+/plugin marketplace add sebwilgosz/agent-plugins
+/plugin install executor@sebwilgosz
+```
+
+If `~/.claude/settings.json` still lists `executor@engineer-of-wealth` under `enabledPlugins`, delete that entry; the install above adds `executor@sebwilgosz`.
+
+To keep the old marketplace name instead, remove it first if you already have it, then add the pinned tag:
+
+```
+/plugin marketplace remove engineer-of-wealth
+/plugin marketplace add sebwilgosz/agent-plugins#engineer-of-wealth-final
+```
+
+The tag freezes the catalog only. Executor itself is still installed from its own repository's latest release.
+
+Existing `@engineer-of-wealth` installs keep working: tested on 2026-12-06, `claude plugin marketplace update engineer-of-wealth` keeps the old name and executor stays installed and enabled. Not tested: a GitHub source, remove then add, or that its commands load in a session.
