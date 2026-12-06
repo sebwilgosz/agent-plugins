@@ -20,17 +20,20 @@ This marketplace was renamed from `engineer-of-wealth` to `sebwilgosz`. Installs
 To move over:
 
 ```
-claude plugin marketplace remove engineer-of-wealth
-claude plugin marketplace add sebwilgosz/agent-plugins
-claude plugin install executor@sebwilgosz
+/plugin marketplace remove engineer-of-wealth
+/plugin marketplace add sebwilgosz/agent-plugins
+/plugin install executor@sebwilgosz
 ```
 
-Then change the key in `~/.claude/settings.json` (`enabledPlugins`) from `executor@engineer-of-wealth` to `executor@sebwilgosz`.
+If `~/.claude/settings.json` still lists `executor@engineer-of-wealth` under `enabledPlugins`, delete that entry; the install above adds `executor@sebwilgosz`.
 
-To stay on the old name, frozen at the last release under it (no updates), pin the tag:
+To keep the old marketplace name instead, remove it first if you already have it, then add the pinned tag:
 
 ```
+/plugin marketplace remove engineer-of-wealth
 /plugin marketplace add sebwilgosz/agent-plugins#engineer-of-wealth-final
 ```
 
-Existing `@engineer-of-wealth` installs keep working from their cached copy. Checked in a scratch config (Claude Code, 2026-12-06): with the marketplace added under the old name and executor installed, I pointed the source at a checkout carrying the new name and ran `claude plugin marketplace update engineer-of-wealth`. The update succeeded, the marketplace stayed registered as `engineer-of-wealth`, and `executor@engineer-of-wealth` (0.15.0) stayed installed and enabled. The test used a local folder source, not the GitHub one. It did not cover remove then add.
+The tag freezes the catalog only. Executor itself is still installed from its own repository's latest release.
+
+Existing `@engineer-of-wealth` installs keep working: tested on 2026-12-06, `claude plugin marketplace update engineer-of-wealth` keeps the old name and executor stays installed and enabled. Not tested: a GitHub source, remove then add, or that its commands load in a session.
