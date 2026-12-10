@@ -1,6 +1,6 @@
-# Engineer of Wealth plugins
+# Sebastian Wilgosz Claude Plugins
 
-Agent plugins for Claude Code by [Sebastian Wilgosz](https://sebwilgosz.com).
+Agent plugins for Claude Code by [Sebastian Wilgosz](https://sebwilgosz.com) that assist on coding, shipping, distributing and selling products.
 
 ```
 /plugin marketplace add sebwilgosz/agent-plugins
