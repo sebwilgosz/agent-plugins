@@ -10,6 +10,7 @@ Agent plugins for Claude Code by [Sebastian Wilgosz](https://sebwilgosz.com).
 | Plugin | What it does | Price | Get it |
 |---|---|---|---|
 | `executor` | Spec in, a stack of reviewed PRs out. It builds each PR, reviews it, verifies every finding and fixes the confirmed bugs. Works best with gh stack. | Free (MIT) | [sebwilgosz.com/products/executor](https://sebwilgosz.com/products/executor) |
+| `ceo` | Company direction: strategy, year, quarter and month plans and reviews, priorities and a decision log. It proposes, you decide, it records. | Paid | Access to the private repo is granted after purchase |
 
 Updates: `/plugin marketplace update sebwilgosz`.
 
