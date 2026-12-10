@@ -17,6 +17,16 @@
       "description": "Spec in, a stack of reviewed PRs out. It builds each PR, reviews it, verifies every finding with its own agent and fixes the confirmed bugs. Works best with gh stack. Free, MIT.",
       "homepage": "https://sebwilgosz.com/products/executor",
       "category": "development"
+    },
+    {
+      "name": "ceo",
+      "source": {
+        "source": "github",
+        "repo": "sebwilgosz/agent-ceo"
+      },
+      "description": "CEO: company direction. Strategy and pivots, year, quarter and month plans and reviews, priorities and a decision log. It proposes, you decide, it records. Paid: install needs access to the private repository, granted after purchase.",
+      "homepage": "https://sebwilgosz.com/products/ceo-leverbot",
+      "category": "productivity"
     }
   ]
 }

@@ -9,7 +9,10 @@ Agent plugins for Claude Code by [Sebastian Wilgosz](https://sebwilgosz.com).
 
 | Plugin | What it does | Price | Get it |
 |---|---|---|---|
-| `executor` | Spec in, a stack of reviewed PRs out. It builds each PR, reviews it, verifies every finding and fixes the confirmed bugs. Works best with gh stack. | Free (MIT) | [sebwilgosz.com/products/executor](https://sebwilgosz.com/products/executor) |
+| `executor` | Spec in, a stack of reviewed PRs out. It builds each PR, reviews it, verifies every finding and fixes the confirmed bugs. Works best with gh stack. [Read the story](https://newsletter.sebwilgosz.com/p/i-dont-code-anymore-executor-does). | Free (MIT) | [sebwilgosz.com/products/executor](https://sebwilgosz.com/products/executor) |
+| `ceo` | Company direction: strategy, year, quarter and month plans and reviews, priorities and a decision log. It proposes, you decide, it records. [Read the story](https://newsletter.sebwilgosz.com/p/plan-your-year-like-a-pro). | Paid | [sebwilgosz.com/products/ceo-leverbot](https://sebwilgosz.com/products/ceo-leverbot) |
+
+Paid plugins install from private repositories. Install with the GitHub account that was given access after purchase (`gh auth status` shows which account is logged in). For automatic updates, set `GITHUB_TOKEN` or `GH_TOKEN` in your environment; without it the plugin stays on the version you installed.
 
 Updates: `/plugin marketplace update sebwilgosz`.
 
